@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.1.2"
+  version: "4.1.3"
 
 package:
   name: devpi-common
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/devpi-common/devpi_common-${{ version }}.tar.gz
-  sha256: b51cb838c7ed60e4d5f81225cf62b917a47034aeb2525502a79414886a53637a
+  sha256: 5bf97d3287d1618db4586465af7c7ffcf8f8a7a200342f1175b55e7327a5fa50
 
 build:
   number: 0
